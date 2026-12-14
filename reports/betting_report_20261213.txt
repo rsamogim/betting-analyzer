@@ -1,10 +1,10 @@
-=== ANALISE PRE-JOGO 00:31 BRT (13/12/2026) ===
+=== ANALISE PRE-JOGO 23:54 BRT (13/12/2026) ===
 
 Ligas analisadas: Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Brasileirao Serie A
 
-Jogos encontrados: 43
-Jogos analisados (linha 2.5 Pinnacle): 4 (9.3% cobertura)
-Creditos usados: 10 / 384
+Jogos encontrados: 41
+Jogos analisados (linha 2.5 Pinnacle): 7 (17.1% cobertura)
+Creditos usados: 10 / 374
 
 === FAIR ODDS (nossa simulacao) vs mercado (Over/Under 2.5) ===
 
@@ -15,33 +15,57 @@ Confira o preco real na Betfair (ou outra casa) e compare: value se Betfair >= F
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.00                      │ ___                    │
-│ Under 2.5 │ 2.00                      │ ___                    │
+│ Over 2.5  │ 1.98                      │ ___                    │
+│ Under 2.5 │ 2.02                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
 [Premier League] Leeds United vs Fulham
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.06                      │ ___                    │
+│ Over 2.5  │ 2.08                      │ ___                    │
+│ Under 2.5 │ 1.93                      │ ___                    │
+└───────────┴───────────────────────────┴────────────────────────┘
+
+[Premier League] Sunderland vs Crystal Palace
+┌───────────┬───────────────────────────┬────────────────────────┐
+│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
+├───────────┼───────────────────────────┼────────────────────────┤
+│ Over 2.5  │ 2.07                      │ ___                    │
+│ Under 2.5 │ 1.93                      │ ___                    │
+└───────────┴───────────────────────────┴────────────────────────┘
+
+[Premier League] Nottingham Forest vs Everton
+┌───────────┬───────────────────────────┬────────────────────────┐
+│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
+├───────────┼───────────────────────────┼────────────────────────┤
+│ Over 2.5  │ 2.19                      │ ___                    │
+│ Under 2.5 │ 1.84                      │ ___                    │
+└───────────┴───────────────────────────┴────────────────────────┘
+
+[LaLiga] Celta Vigo vs Atlético Madrid
+┌───────────┬───────────────────────────┬────────────────────────┐
+│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
+├───────────┼───────────────────────────┼────────────────────────┤
+│ Over 2.5  │ 2.04                      │ ___                    │
+│ Under 2.5 │ 1.96                      │ ___                    │
+└───────────┴───────────────────────────┴────────────────────────┘
+
+[LaLiga] Alavés vs Elche CF
+┌───────────┬───────────────────────────┬────────────────────────┐
+│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
+├───────────┼───────────────────────────┼────────────────────────┤
+│ Over 2.5  │ 1.96                      │ ___                    │
+│ Under 2.5 │ 2.04                      │ ___                    │
+└───────────┴───────────────────────────┴────────────────────────┘
+
+[Serie A] Fiorentina vs Bologna
+┌───────────┬───────────────────────────┬────────────────────────┐
+│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
+├───────────┼───────────────────────────┼────────────────────────┤
+│ Over 2.5  │ 2.07                      │ ___                    │
 │ Under 2.5 │ 1.94                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
-[LaLiga] Deportivo La Coruña vs Athletic Bilbao
-┌───────────┬───────────────────────────┬────────────────────────┐
-│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
-├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 1.97                      │ ___                    │
-│ Under 2.5 │ 2.03                      │ ___                    │
-└───────────┴───────────────────────────┴────────────────────────┘
-
-[Serie A] Napoli vs AC Milan
-┌───────────┬───────────────────────────┬────────────────────────┐
-│ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
-├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 1.84                      │ ___                    │
-│ Under 2.5 │ 2.19                      │ ___                    │
-└───────────┴───────────────────────────┴────────────────────────┘
-
 === RESUMO ===
-Fair odds calculadas pra 4 jogo(s). Comparacao com o mercado e manual.
+Fair odds calculadas pra 7 jogo(s). Comparacao com o mercado e manual.
