@@ -1,10 +1,10 @@
-=== ANALISE PRE-JOGO 02:23 BRT (16/12/2026) ===
+=== ANALISE PRE-JOGO 17:34 BRT (16/12/2026) ===
 
 Ligas analisadas: Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Brasileirao Serie A
 
 Jogos encontrados: 39
 Jogos analisados (linha 2.5 Pinnacle): 5 (12.8% cobertura)
-Creditos usados: 10 / 354
+Creditos usados: 10 / 344
 
 === FAIR ODDS (nossa simulacao) vs mercado (Over/Under 2.5) ===
 
@@ -15,24 +15,24 @@ Confira o preco real na Betfair (ou outra casa) e compare: value se Betfair >= F
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.10                      │ ___                    │
-│ Under 2.5 │ 1.91                      │ ___                    │
+│ Over 2.5  │ 2.06                      │ ___                    │
+│ Under 2.5 │ 1.94                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
 [Premier League] Sunderland vs Crystal Palace
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.09                      │ ___                    │
-│ Under 2.5 │ 1.92                      │ ___                    │
+│ Over 2.5  │ 2.07                      │ ___                    │
+│ Under 2.5 │ 1.93                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
 [LaLiga] Celta Vigo vs Atlético Madrid
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.04                      │ ___                    │
-│ Under 2.5 │ 1.96                      │ ___                    │
+│ Over 2.5  │ 2.01                      │ ___                    │
+│ Under 2.5 │ 1.99                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
 [LaLiga] Alavés vs Elche CF
@@ -47,8 +47,8 @@ Confira o preco real na Betfair (ou outra casa) e compare: value se Betfair >= F
 ┌───────────┬───────────────────────────┬────────────────────────┐
 │ Mercado   │ Fair Odds (nossa analise) │ Betfair (voce compara) │
 ├───────────┼───────────────────────────┼────────────────────────┤
-│ Over 2.5  │ 2.01                      │ ___                    │
-│ Under 2.5 │ 1.99                      │ ___                    │
+│ Over 2.5  │ 2.02                      │ ___                    │
+│ Under 2.5 │ 1.98                      │ ___                    │
 └───────────┴───────────────────────────┴────────────────────────┘
 
 === RESUMO ===
